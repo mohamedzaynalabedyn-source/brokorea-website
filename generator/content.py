@@ -746,3 +746,122 @@ T["ar"].update(
     msg_captcha_unavailable="تعذّر تحميل التحقق الأمني. تحقّق من اتصالك وحاول مرة أخرى، أو راسلنا على info@brokorea.com أو عبر واتساب.",
     captcha_retry="حاول مرة أخرى",
 )
+
+# Legal review (23 Dec 2026): privacy policy page, a link to it under the quote form and in the
+# footer, and a note that brand names belong to their owners. The site sets no cookies and loads no
+# analytics or advertising scripts; the policy says so. If that changes, update privacy_secs.
+# privacy_secs: list of (heading, [paragraphs]); a paragraph that is a list becomes a bullet list.
+T["en"].update(
+    privacy_l="Privacy Policy",
+    privacy_title="Privacy Policy | BRO KOREA",
+    privacy_desc="How BRO KOREA collects, uses and protects the details you send through this website, by email or on WhatsApp.",
+    privacy_h1="Privacy Policy",
+    privacy_lead="This policy explains what information BRO KOREA collects when you use brokorea.com or contact us, why we collect it, and the choices you have.",
+    privacy_date="Effective date: 23 December 2026",
+    f_privacy="We only use your details to reply to your request.",
+    f_privacy_more="See our Privacy Policy.",
+    trademark_note="Hyundai, Kia, Genesis, Mobis, NGK and other brand names belong to their owners. BRO KOREA is an independent trader and is not affiliated with or endorsed by these companies.",
+    privacy_secs=[
+        ("Who we are", [
+            "BRO KOREA (주식회사 브로코리아, Business Reg. No. 201-86-30533) is an automotive trading company in Seoul, South Korea. We are responsible for the personal information described in this policy.",
+            "Questions about privacy: email info@brokorea.com or message us on WhatsApp at +82 10-3949-1286.",
+        ]),
+        ("What we collect", [
+            "When you send a quote request, email us or message us, we receive the details you choose to give us:",
+            ["Your name, company, country, email address and WhatsApp number",
+             "Vehicle details (make, model, year, VIN or chassis number), part numbers, quantities, destination and notes",
+             "Files and photos you send by email or WhatsApp"],
+            "Our website host (GitHub Pages) automatically records technical data such as your IP address and browser type to deliver and protect the site. We do not use this data to identify you.",
+        ]),
+        ("Why we use it", [
+            ["To reply to your request and prepare a quotation",
+             "To process orders, payments, packing, export documents and shipping",
+             "To keep business and tax records required by Korean law",
+             "To protect the website and the quote form against spam and misuse"],
+            "We use your details because you asked us for a quote or an order (steps taken at your request before and during a contract), and to meet our legal obligations. We do not sell your information and we do not use it for advertising.",
+        ]),
+        ("Cookies and tracking", [
+            "This website does not use cookies, analytics, advertising or tracking tools. Fonts and scripts are served from our own site.",
+            "The site stores one small setting in your browser for the current visit only, so the logo animation plays once. It contains no personal information and is deleted when you close the tab.",
+        ]),
+        ("Who we share it with", [
+            "We share your information only with the services and partners needed to handle your request:",
+            ["Web3Forms, which delivers quote form messages to our email inbox",
+             "hCaptcha, if a security check is shown on the quote form, to tell people from automated spam",
+             "WhatsApp (Meta), if you choose to contact us on WhatsApp",
+             "Our email provider, and when you place an order, suppliers, freight forwarders, shipping companies, customs brokers and banks, as needed to complete it"],
+            "Some of these services store data outside South Korea. They receive only what they need for their task. We may also disclose information when the law requires it.",
+        ]),
+        ("How long we keep it", [
+            "Quote requests that do not lead to an order are kept for up to 3 years from our last contact, then deleted. Order and transaction records are kept for 5 years, as Korean tax and commercial law requires. You can ask us to delete your information earlier where the law allows.",
+        ]),
+        ("Your rights", [
+            "You can ask to see, correct or delete your personal information, or ask us to stop using it. Email info@brokorea.com and we will reply within 10 days. We may need to confirm your identity first.",
+            "You do not have to give us your details, but without contact details we cannot reply to your request.",
+            "If you are not satisfied with our answer, you can contact the Personal Information Protection Commission of Korea (www.pipc.go.kr) or the data protection authority in your country.",
+        ]),
+        ("Security", [
+            "The website uses HTTPS, and access to our inbox and records is limited to the staff who handle your request. No method of sending or storing data is completely secure, so please do not send payment card details through the form or by email.",
+        ]),
+        ("Changes to this policy", [
+            "We may update this policy. The effective date at the top shows when it last changed.",
+        ]),
+    ],
+)
+T["ar"].update(
+    privacy_l="سياسة الخصوصية",
+    privacy_title="سياسة الخصوصية | BRO KOREA",
+    privacy_desc="كيف تجمع BRO KOREA البيانات التي ترسلها عبر هذا الموقع أو البريد الإلكتروني أو واتساب وكيف تستخدمها وتحميها.",
+    privacy_h1="سياسة الخصوصية",
+    privacy_lead="توضّح هذه السياسة المعلومات التي تجمعها BRO KOREA عند استخدامك موقع brokorea.com أو تواصلك معنا، وسبب جمعها، والخيارات المتاحة لك.",
+    privacy_date="تاريخ السريان: 23 ديسمبر 2026",
+    f_privacy="نستخدم بياناتك فقط للرد على طلبك.",
+    f_privacy_more="اطّلع على سياسة الخصوصية.",
+    trademark_note="هيونداي وكيا وجينيسيس وموبيس وNGK وغيرها من الأسماء التجارية مملوكة لأصحابها. BRO KOREA تاجر مستقل وليست تابعة لهذه الشركات أو معتمدة منها.",
+    privacy_secs=[
+        ("من نحن", [
+            "BRO KOREA (주식회사 브로코리아، رقم السجل التجاري ⁦201-86-30533⁩) شركة تجارة سيارات وقطع غيار في سيول، كوريا الجنوبية، وهي المسؤولة عن المعلومات الشخصية الموضّحة في هذه السياسة.",
+            "للاستفسارات المتعلقة بالخصوصية: راسلنا على info@brokorea.com أو عبر واتساب على الرقم ⁦+82 10-3949-1286⁩.",
+        ]),
+        ("المعلومات التي نجمعها", [
+            "عندما ترسل طلب عرض سعر أو تراسلنا بالبريد الإلكتروني أو واتساب، نستلم البيانات التي تختار إرسالها:",
+            ["اسمك وشركتك ودولتك وبريدك الإلكتروني ورقم واتساب",
+             "بيانات السيارة (الماركة والموديل وسنة الصنع ورقم الشاصي VIN) وأرقام القطع والكميات والوجهة والملاحظات",
+             "الملفات والصور التي ترسلها بالبريد الإلكتروني أو واتساب"],
+            "يسجّل مستضيف الموقع (GitHub Pages) تلقائيًا بيانات تقنية مثل عنوان IP ونوع المتصفح لتشغيل الموقع وحمايته، ولا نستخدم هذه البيانات للتعرّف عليك.",
+        ]),
+        ("لماذا نستخدمها", [
+            ["للرد على طلبك وإعداد عرض السعر",
+             "لتنفيذ الطلبات والدفع والتغليف ووثائق التصدير والشحن",
+             "للاحتفاظ بالسجلات التجارية والضريبية التي يفرضها القانون الكوري",
+             "لحماية الموقع ونموذج الطلب من الرسائل المزعجة وإساءة الاستخدام"],
+            "نستخدم بياناتك لأنك طلبت منا عرض سعر أو طلبية (خطوات تتم بناءً على طلبك قبل العقد وأثناءه)، وللوفاء بالتزاماتنا القانونية. لا نبيع معلوماتك ولا نستخدمها للإعلانات.",
+        ]),
+        ("ملفات تعريف الارتباط (الكوكيز) والتتبّع", [
+            "لا يستخدم هذا الموقع ملفات تعريف الارتباط (الكوكيز) أو أدوات التحليل أو الإعلانات أو التتبّع. الخطوط والبرمجيات تُحمَّل من موقعنا نفسه.",
+            "يحفظ الموقع إعدادًا صغيرًا واحدًا في متصفحك خلال الزيارة الحالية فقط، حتى تظهر حركة الشعار مرة واحدة. لا يحتوي على أي معلومات شخصية ويُحذف عند إغلاق الصفحة.",
+        ]),
+        ("مع من نشاركها", [
+            "نشارك معلوماتك فقط مع الخدمات والشركاء اللازمين لتنفيذ طلبك:",
+            ["Web3Forms، التي توصل رسائل نموذج الطلب إلى بريدنا الإلكتروني",
+             "hCaptcha، إذا ظهر تحقق أمني في نموذج الطلب، للتمييز بين الأشخاص والرسائل الآلية",
+             "واتساب (Meta)، إذا اخترت التواصل معنا عبر واتساب",
+             "مزوّد البريد الإلكتروني لدينا، وعند تنفيذ طلبية: الموردون وشركات الشحن والتخليص الجمركي والبنوك بالقدر اللازم لإتمامها"],
+            "تخزّن بعض هذه الخدمات البيانات خارج كوريا الجنوبية، ولا تتلقى إلا ما تحتاجه لمهمتها. وقد نفصح عن المعلومات عندما يفرض القانون ذلك.",
+        ]),
+        ("مدة الاحتفاظ", [
+            "نحتفظ بطلبات عروض الأسعار التي لا تتحول إلى طلبية لمدة تصل إلى 3 سنوات من آخر تواصل ثم نحذفها. ونحتفظ بسجلات الطلبيات والمعاملات لمدة 5 سنوات كما يفرض القانون الضريبي والتجاري الكوري. يمكنك أن تطلب حذف معلوماتك قبل ذلك حيث يسمح القانون.",
+        ]),
+        ("حقوقك", [
+            "يحق لك أن تطلب الاطلاع على معلوماتك الشخصية أو تصحيحها أو حذفها أو إيقاف استخدامها. راسلنا على info@brokorea.com وسنرد خلال 10 أيام، وقد نحتاج إلى التحقق من هويتك أولًا.",
+            "تقديم بياناتك ليس إلزاميًا، لكننا لا نستطيع الرد على طلبك دون بيانات تواصل.",
+            "إذا لم تكن راضيًا عن ردّنا، يمكنك التواصل مع لجنة حماية المعلومات الشخصية في كوريا (www.pipc.go.kr) أو مع جهة حماية البيانات في بلدك.",
+        ]),
+        ("الأمان", [
+            "يستخدم الموقع اتصال HTTPS، ويقتصر الوصول إلى بريدنا وسجلاتنا على الموظفين الذين يتولّون طلبك. لا توجد وسيلة إرسال أو تخزين آمنة تمامًا، لذا يُرجى عدم إرسال بيانات بطاقات الدفع عبر النموذج أو البريد الإلكتروني.",
+        ]),
+        ("التغييرات على هذه السياسة", [
+            "قد نحدّث هذه السياسة، ويوضّح تاريخ السريان في الأعلى آخر تعديل.",
+        ]),
+    ],
+)

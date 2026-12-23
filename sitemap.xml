@@ -238,4 +238,18 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://brokorea.com/ar/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://brokorea.com/about.html"/>
   </url>
+  <url>
+    <loc>https://brokorea.com/privacy.html</loc>
+    <lastmod>2026-10-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brokorea.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://brokorea.com/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brokorea.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://brokorea.com/ar/privacy.html</loc>
+    <lastmod>2026-10-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brokorea.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://brokorea.com/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brokorea.com/privacy.html"/>
+  </url>
 </urlset>
