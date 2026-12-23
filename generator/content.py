@@ -781,7 +781,7 @@ T["en"].update(
             "We use your details because you asked us for a quote or an order (steps taken at your request before and during a contract), and to meet our legal obligations. We do not sell your information and we do not use it for advertising.",
         ]),
         ("Cookies and tracking", [
-            "This website does not use cookies, analytics, advertising or tracking tools. Fonts and scripts are served from our own site.",
+            "This website does not use analytics, advertising or tracking tools, and our own pages set no cookies. Fonts and scripts are served from our own site, except the hCaptcha security check described below: if it is shown on the quote form, hCaptcha loads its script from its own servers and may set cookies needed for the check (see hCaptcha's privacy policy at hcaptcha.com/privacy).",
             "The site stores one small setting in your browser for the current visit only, so the logo animation plays once. It contains no personal information and is deleted when you close the tab.",
         ]),
         ("Who we share it with", [
@@ -820,8 +820,8 @@ T["ar"].update(
     trademark_note="هيونداي وكيا وجينيسيس وموبيس وNGK وغيرها من الأسماء التجارية مملوكة لأصحابها. BRO KOREA تاجر مستقل وليست تابعة لهذه الشركات أو معتمدة منها.",
     privacy_secs=[
         ("من نحن", [
-            "BRO KOREA (주식회사 브로코리아، رقم السجل التجاري ⁦201-86-30533⁩) شركة تجارة سيارات وقطع غيار في سيول، كوريا الجنوبية، وهي المسؤولة عن المعلومات الشخصية الموضّحة في هذه السياسة.",
-            "للاستفسارات المتعلقة بالخصوصية: راسلنا على info@brokorea.com أو عبر واتساب على الرقم ⁦+82 10-3949-1286⁩.",
+            "BRO KOREA (주식회사 브로코리아، رقم السجل التجاري \u2066201-86-30533\u2069) شركة تجارة سيارات وقطع غيار في سيول، كوريا الجنوبية، وهي المسؤولة عن المعلومات الشخصية الموضّحة في هذه السياسة.",
+            "للاستفسارات المتعلقة بالخصوصية: راسلنا على info@brokorea.com أو عبر واتساب على الرقم \u2066+82 10-3949-1286\u2069.",
         ]),
         ("المعلومات التي نجمعها", [
             "عندما ترسل طلب عرض سعر أو تراسلنا بالبريد الإلكتروني أو واتساب، نستلم البيانات التي تختار إرسالها:",
@@ -838,7 +838,7 @@ T["ar"].update(
             "نستخدم بياناتك لأنك طلبت منا عرض سعر أو طلبية (خطوات تتم بناءً على طلبك قبل العقد وأثناءه)، وللوفاء بالتزاماتنا القانونية. لا نبيع معلوماتك ولا نستخدمها للإعلانات.",
         ]),
         ("ملفات تعريف الارتباط (الكوكيز) والتتبّع", [
-            "لا يستخدم هذا الموقع ملفات تعريف الارتباط (الكوكيز) أو أدوات التحليل أو الإعلانات أو التتبّع. الخطوط والبرمجيات تُحمَّل من موقعنا نفسه.",
+            "لا يستخدم هذا الموقع أدوات التحليل أو الإعلانات أو التتبّع، ولا تضع صفحاتنا أي ملفات تعريف ارتباط (كوكيز). الخطوط والبرمجيات تُحمَّل من موقعنا نفسه، باستثناء التحقق الأمني hCaptcha الموضّح أدناه: إذا ظهر في نموذج الطلب، تُحمِّل hCaptcha برمجيتها من خوادمها وقد تضع ملفات تعريف ارتباط لازمة للتحقق (راجع سياسة خصوصية hCaptcha على hcaptcha.com/privacy).",
             "يحفظ الموقع إعدادًا صغيرًا واحدًا في متصفحك خلال الزيارة الحالية فقط، حتى تظهر حركة الشعار مرة واحدة. لا يحتوي على أي معلومات شخصية ويُحذف عند إغلاق الصفحة.",
         ]),
         ("مع من نشاركها", [
