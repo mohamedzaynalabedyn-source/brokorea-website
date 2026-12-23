@@ -786,7 +786,8 @@ T["en"].update(
         ]),
         ("Who we share it with", [
             "We share your information only with the services and partners needed to handle your request:",
-            ["Web3Forms, which delivers quote form messages to our email inbox",
+            ["GitHub (GitHub Pages), which hosts this website and keeps technical logs such as IP addresses",
+             "Web3Forms, which delivers quote form messages to our email inbox",
              "hCaptcha, if a security check is shown on the quote form, to tell people from automated spam",
              "WhatsApp (Meta), if you choose to contact us on WhatsApp",
              "Our email provider, and when you place an order, suppliers, freight forwarders, shipping companies, customs brokers and banks, as needed to complete it"],
@@ -843,7 +844,8 @@ T["ar"].update(
         ]),
         ("مع من نشاركها", [
             "نشارك معلوماتك فقط مع الخدمات والشركاء اللازمين لتنفيذ طلبك:",
-            ["Web3Forms، التي توصل رسائل نموذج الطلب إلى بريدنا الإلكتروني",
+            ["GitHub (GitHub Pages)، التي تستضيف هذا الموقع وتحتفظ بسجلات تقنية مثل عناوين IP",
+             "Web3Forms، التي توصل رسائل نموذج الطلب إلى بريدنا الإلكتروني",
              "hCaptcha، إذا ظهر تحقق أمني في نموذج الطلب، للتمييز بين الأشخاص والرسائل الآلية",
              "واتساب (Meta)، إذا اخترت التواصل معنا عبر واتساب",
              "مزوّد البريد الإلكتروني لدينا، وعند تنفيذ طلبية: الموردون وشركات الشحن والتخليص الجمركي والبنوك بالقدر اللازم لإتمامها"],
