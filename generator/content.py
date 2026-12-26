@@ -764,7 +764,7 @@ T["en"].update(
     privacy_secs=[
         ("Who we are", [
             "BRO KOREA (주식회사 브로코리아, Business Reg. No. 201-86-30533) is an automotive trading company in Seoul, South Korea. We are responsible for the personal information described in this policy.",
-            "Questions about privacy: email info@brokorea.com or message us on WhatsApp at +82 10-3949-1286.",
+            "Privacy contact (person responsible for personal information): AL SHEKH NAZEH MOHAMMED DEEB AHMED, owner. Email info@brokorea.com or message us on WhatsApp at +82 10-3949-1286.",
         ]),
         ("What we collect", [
             "When you send a quote request, email us or message us, we receive the details you choose to give us:",
@@ -822,7 +822,7 @@ T["ar"].update(
     privacy_secs=[
         ("من نحن", [
             "BRO KOREA (주식회사 브로코리아، رقم السجل التجاري \u2066201-86-30533\u2069) شركة تجارة سيارات وقطع غيار في سيول، كوريا الجنوبية، وهي المسؤولة عن المعلومات الشخصية الموضّحة في هذه السياسة.",
-            "للاستفسارات المتعلقة بالخصوصية: راسلنا على info@brokorea.com أو عبر واتساب على الرقم \u2066+82 10-3949-1286\u2069.",
+            "مسؤول حماية المعلومات الشخصية: الشيخ نزيه محمد ديب أحمد، مالك الشركة. للاستفسارات المتعلقة بالخصوصية: راسلنا على info@brokorea.com أو عبر واتساب على الرقم \u2066+82 10-3949-1286\u2069.",
         ]),
         ("المعلومات التي نجمعها", [
             "عندما ترسل طلب عرض سعر أو تراسلنا بالبريد الإلكتروني أو واتساب، نستلم البيانات التي تختار إرسالها:",
