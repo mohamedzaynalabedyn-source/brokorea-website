@@ -531,3 +531,11 @@ a.contact-card:hover .cc-v { color: var(--blue); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+/* Legal pages (privacy policy) and the footer's legal lines */
+.legal h2 { font-size: 1.375rem; margin: 1.8em 0 .5em; }
+.legal ul { list-style: disc; padding-inline-start: 1.4em; margin: 0 0 1em; }
+.legal li { margin-bottom: .35em; }
+.foot-bottom p { margin: 0 0 .5em; }
+.foot-bottom a { color: inherit; text-decoration: underline; }
+.foot-tm { font-size: .8125rem; opacity: .75; max-width: 60em; }

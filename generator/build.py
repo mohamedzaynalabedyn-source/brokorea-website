@@ -198,7 +198,10 @@ def layout(lang, path, title, desc, main, active=None, noindex=False, jsonld="",
       <ul class="foot-links">{foot_nav}</ul>
     </div>
   </div>
-  <div class="wrap foot-bottom">© <span data-year>2026</span> BRO KOREA. {e(t['rights'])}</div>
+  <div class="wrap foot-bottom">
+    <p>© <span data-year>2026</span> BRO KOREA. {e(t['rights'])} · <a href="{base}privacy.html">{e(t['privacy_l'])}</a></p>
+    <p class="foot-tm">{e(t['trademark_note'])}</p>
+  </div>
 </footer>
 {wa_float_html}{scripts}<script src="{p}assets/js/logo-anim.js" defer></script>
 <script src="{p}assets/js/main.js" defer></script>
@@ -644,7 +647,7 @@ def quote(lang):
 
       <div class="form-foot">
         <button class="btn btn-primary btn-lg" type="submit">{e(t['f_send'])}</button>
-        <p class="muted small">{req} {e(t['f_req'])} · {e(t['f_privacy'])}</p>
+        <p class="muted small">{req} {e(t['f_req'])} · {e(t['f_privacy'])} <a href="{base}privacy.html">{e(t['f_privacy_more'])}</a></p>
       </div>
       <p class="form-status" role="status" aria-live="polite" hidden></p>
     </form>
@@ -726,6 +729,23 @@ def thanks(lang):
   <a class="btn btn-outline btn-lg" href="{href(base, 'index.html')}">{e(t['back_home'])}</a></div>
 </div></section>"""
     return layout(lang, path, t["thanks_title"], t["thanks_p"], main, noindex=True)
+
+
+def privacy(lang):
+    t = T[lang]; path = "privacy.html"; p, base = ctx(lang, path)
+    def block(x):
+        if isinstance(x, list):
+            return "<ul>" + "".join(f"<li>{e(i)}</li>" for i in x) + "</ul>"
+        return f"<p>{e(x)}</p>"
+    secs = "".join(f"<h2>{e(h)}</h2>" + "".join(block(x) for x in body) for h, body in t["privacy_secs"])
+    main = page_head(t["privacy_h1"], t["privacy_lead"]) + f"""
+<section class="section">
+  <div class="wrap narrow legal">
+    <p class="muted">{e(t['privacy_date'])}</p>
+    {secs}
+  </div>
+</section>"""
+    return layout(lang, path, t["privacy_title"], t["privacy_desc"], main)
 
 
 def not_found():
@@ -833,7 +853,7 @@ def about_svg():
 # ---------------------------------------------------------------- sitemap
 def sitemap():
     paths = ["index.html", "catalog.html"] + [f"catalog/{c['slug']}.html" for c in CATEGORIES] + \
-        ["brands.html", "how-it-works.html", "quote.html", "about.html"]
+        ["brands.html", "how-it-works.html", "quote.html", "about.html", "privacy.html"]
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for pth in paths:
@@ -859,6 +879,7 @@ def main():
         write(pre + "quote.html", quote(lang))
         write(pre + "about.html", about(lang))
         write(pre + "thank-you.html", thanks(lang))
+        write(pre + "privacy.html", privacy(lang))
     write("404.html", not_found())
     # (the old line-drawing SVGs are retired: every category now has a product image)
     write("sitemap.xml", sitemap())
